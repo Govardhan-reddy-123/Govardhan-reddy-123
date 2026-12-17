@@ -1,42 +1,50 @@
-<!-- ============ HERO BANNER ============ -->
+<!-- ======================= HERO ======================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Govardhan%20Reddy&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Analytics%20%7C%20Artificial%20Intelligence&descSize=18&descAlignY=60" alt="Govardhan Reddy banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=GOVARDHAN%20REDDY&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Analytics%20%E2%80%A2%20Artificial%20Intelligence%20%E2%80%A2%20Machine%20Learning&descSize=16&descAlignY=60" alt="Govardhan Reddy" width="100%"/>
 
 <a href="https://github.com/Govardhan-reddy-123">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=Aspiring+Data+Analyst;Artificial+Intelligence+Student;Python+and+SQL+Learner;Exploring+Machine+Learning;Turning+Data+into+Insights" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&height=50&lines=Aspiring+Data+Analyst;B.Sc.+Artificial+Intelligence+Student;Python+and+SQL+Learner;Exploring+Machine+Learning;Turning+Data+into+Insights" alt="Typing animation"/>
 </a>
 
-<p><b>B.Sc. Artificial Intelligence student building a career in data analytics, one project at a time.</b></p>
-
-<img src="https://komarev.com/ghpvc/?username=Govardhan-reddy-123&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile views" />
-
-<br/><br/>
+<br/>
 
 <a href="https://www.linkedin.com/in/govardhan-reddy-mandireddy-770603334/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:r.govardan393@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=Govardhan-reddy-123&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 <br/>
 
-<!-- ============ ABOUT ME ============ -->
-## About Me
+<!-- ======================= ABOUT ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=ABOUT%20ME&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="About Me" width="100%"/>
 
-I'm a final-year **B.Sc. Artificial Intelligence** student at **Krishna Veni Degree College (Autonomous)**, and I've also completed a minor program in **AI and Data Science** through an **IIT Indore** course.
+I'm a final-year **B.Sc. Artificial Intelligence** student at **Krishna Veni Degree College (Autonomous)**, with a minor program in **AI and Data Science** through an **IIT Indore** course.
 
-My focus is **Data Analytics**, with growing interest in **AI/ML**. I learn by building: I pair coursework with regular SQL and Python practice, and turn what I learn into practical projects that answer real business questions.
+My focus is **Data Analytics**, with a growing interest in **AI/ML**. I learn by building: I combine coursework with regular SQL and Python practice, and turn it into projects that answer real business questions.
 
-**Roles I'm aiming for:** Data Analyst · Business Analyst · AI/ML Engineer · Data Scientist
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Focus</b><br/>Data Analytics</td>
+    <td align="center" width="25%"><b>Education</b><br/>B.Sc. Artificial Intelligence</td>
+    <td align="center" width="25%"><b>Learning</b><br/>Python, SQL, Power BI, ML</td>
+    <td align="center" width="25%"><b>Open To</b><br/>Entry-level data roles</td>
+  </tr>
+</table>
+</div>
 
-**Currently learning:** Python · SQL · Excel · Power BI · Statistics · Machine Learning · Git and GitHub
+**Roles I'm aiming for:** Data Analyst &nbsp;|&nbsp; Business Analyst &nbsp;|&nbsp; AI/ML Engineer &nbsp;|&nbsp; Data Scientist
 
 <br/>
 
-<!-- ============ TECH STACK ============ -->
-## Tech Stack
+<!-- ======================= TECH STACK ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=TECH%20STACK&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Tech Stack" width="100%"/>
 
-> Skills I'm actively learning and applying in projects.
+<p align="center"><i>Skills I'm actively learning and applying in projects</i></p>
+
+<div align="center">
 
 **Programming**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -58,10 +66,12 @@ My focus is **Data Analytics**, with growing interest in **AI/ML**. I learn by b
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
 
+</div>
+
 <br/>
 
-<!-- ============ FEATURED PROJECTS ============ -->
-## Featured Projects
+<!-- ======================= PROJECTS ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=FEATURED%20PROJECTS&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Featured Projects" width="100%"/>
 
 <table>
   <tr>
@@ -102,14 +112,14 @@ My focus is **Data Analytics**, with growing interest in **AI/ML**. I learn by b
 
 <br/>
 
-<!-- ============ GITHUB STATS ============ -->
-## GitHub Dashboard
+<!-- ======================= GITHUB STATS ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=GITHUB%20DASHBOARD&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="GitHub Dashboard" width="100%"/>
 
 <div align="center">
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Govardhan-reddy-123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=Govardhan-reddy-123&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="100%"/>
     </td>
     <td width="50%" align="center">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Govardhan-reddy-123&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="100%"/>
@@ -119,26 +129,28 @@ My focus is **Data Analytics**, with growing interest in **AI/ML**. I learn by b
 
 <img src="https://streak-stats.demolab.com?user=Govardhan-reddy-123&theme=tokyonight&hide_border=true" alt="GitHub streak" width="100%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Govardhan-reddy-123&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/7c3aed/Govardhan-reddy-123" alt="Contribution calendar" width="100%"/>
 </div>
 
 <br/>
 
-<!-- ============ CONTRIBUTION SNAKE ============ -->
-## Contribution Snake
+<!-- ======================= SNAKE ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=CONTRIBUTION%20SNAKE&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Contribution Snake" width="100%"/>
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake.svg"/>
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake-dark.svg" width="100%"/>
 </picture>
 </div>
 
 <br/>
 
-<!-- ============ CONNECT ============ -->
-## Connect With Me
+<!-- ======================= CONNECT ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=LET%27S%20CONNECT&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Let's Connect" width="100%"/>
 
 <div align="center">
 <a href="https://github.com/Govardhan-reddy-123"><img src="https://img.shields.io/badge/GitHub-Govardhan--reddy--123-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -148,11 +160,11 @@ My focus is **Data Analytics**, with growing interest in **AI/ML**. I learn by b
 
 <br/>
 
-<!-- ============ FOOTER ============ -->
+<!-- ======================= FOOTER ======================= -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=620&lines=Learning+continuously.+Building+consistently.;Turning+ideas+into+impact." alt="Footer quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=620&lines=Learning+continuously.+Building+consistently.;Turning+ideas+into+impact." alt="Footer quote"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer wave" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer" width="100%"/>
 
 </div>
