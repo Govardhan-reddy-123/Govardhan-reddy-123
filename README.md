@@ -1,171 +1,94 @@
-<!-- ======================= HERO ======================= -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=GOVARDHAN%20REDDY&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Analytics%20%E2%80%A2%20Artificial%20Intelligence%20%E2%80%A2%20Machine%20Learning&descSize=16&descAlignY=60" alt="Govardhan Reddy" width="100%"/>
-
-<a href="https://github.com/Govardhan-reddy-123">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&height=50&lines=Aspiring+Data+Analyst;B.Sc.+Artificial+Intelligence+Student;Python+and+SQL+Learner;Exploring+Machine+Learning;Turning+Data+into+Insights" alt="Typing animation"/>
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/govardhan-reddy-mandireddy-770603334/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:r.govardan393@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=Govardhan-reddy-123&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
-
-</div>
-
-<br/>
-
-<!-- ======================= ABOUT ======================= -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=ABOUT%20ME&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="About Me" width="100%"/>
-
-I'm a final-year **B.Sc. Artificial Intelligence** student at **Krishna Veni Degree College (Autonomous)**, with a minor program in **AI and Data Science** through an **IIT Indore** course.
-
-My focus is **Data Analytics**, with a growing interest in **AI/ML**. I learn by building: I combine coursework with regular SQL and Python practice, and turn it into projects that answer real business questions.
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%"><b>Focus</b><br/>Data Analytics</td>
-    <td align="center" width="25%"><b>Education</b><br/>B.Sc. Artificial Intelligence</td>
-    <td align="center" width="25%"><b>Learning</b><br/>Python, SQL, Power BI, ML</td>
-    <td align="center" width="25%"><b>Open To</b><br/>Entry-level data roles</td>
-  </tr>
-</table>
-</div>
-
-**Roles I'm aiming for:** Data Analyst &nbsp;|&nbsp; Business Analyst &nbsp;|&nbsp; AI/ML Engineer &nbsp;|&nbsp; Data Scientist
-
-<br/>
-
-<!-- ======================= TECH STACK ======================= -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=TECH%20STACK&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Tech Stack" width="100%"/>
-
-<p align="center"><i>Skills I'm actively learning and applying in projects</i></p>
-
-<div align="center">
-
-**Programming**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/SQL-00D9FF?style=for-the-badge&logoColor=white" alt="SQL"/>
-
-**Data Analysis and Visualisation**<br/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-
-**Databases**<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="MS SQL Server"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-
-**Tools**<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-
-</div>
-
-<br/>
-
-<!-- ======================= PROJECTS ======================= -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=FEATURED%20PROJECTS&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Featured Projects" width="100%"/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Customer Shopping Behavior Analysis</h3>
-      <p>End-to-end analysis of roughly <b>3,900 retail transactions</b> to understand customer purchasing patterns.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-      </p>
-      <ul>
-        <li>Data analysis with Python and Pandas</li>
-        <li>Database querying with MySQL</li>
-        <li>Interactive dashboard in Power BI</li>
-      </ul>
-      <!-- TODO: replace PROJECT-REPO-NAME with your real repository name -->
-      <a href="https://github.com/Govardhan-reddy-123/customer_behaviour_analysis_mgr
-"><b>View Repository &rarr;</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>SQL Daily Practice</h3>
-      <p>A growing collection of SQL problems solved regularly to build strong query-writing fundamentals.</p>
-      <p>
-        <img src="https://img.shields.io/badge/SQL-00D9FF?style=flat-square" alt="SQL"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-      </p>
-      <ul>
-        <li>Joins, aggregations and subqueries</li>
-        <li>Window functions and CTEs</li>
-        <li>Consistent daily practice</li>
-      </ul>
-      <!-- TODO: replace SQL-PRACTICE-REPO-NAME with your real repository name -->
-      <a href="https://github.com/Govardhan-reddy-123/SQL_DAILY-PRACTICE"><b>View Repository &rarr;</b></a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ======================= GITHUB STATS ======================= -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=GITHUB%20DASHBOARD&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="GitHub Dashboard" width="100%"/>
-
-<div align="center">
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Govardhan-reddy-123&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="100%"/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Govardhan-reddy-123&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="100%"/>
-    </td>
-  </tr>
-</table>
-
-<img src="https://streak-stats.demolab.com?user=Govardhan-reddy-123&theme=tokyonight&hide_border=true" alt="GitHub streak" width="100%"/>
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/7c3aed/Govardhan-reddy-123" alt="Contribution calendar" width="100%"/>
-</div>
-
-<br/>
-
-<!-- ======================= SNAKE ======================= -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=CONTRIBUTION%20SNAKE&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Contribution Snake" width="100%"/>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake.svg"/>
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Govardhan-reddy-123/Govardhan-reddy-123/output/github-snake-dark.svg" width="100%"/>
-</picture>
-</div>
-
-<br/>
-
-<!-- ======================= CONNECT ======================= -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=70&section=header&text=LET%27S%20CONNECT&fontSize=26&fontColor=00D9FF&fontAlignY=50" alt="Let's Connect" width="100%"/>
-
-<div align="center">
-<a href="https://github.com/Govardhan-reddy-123"><img src="https://img.shields.io/badge/GitHub-Govardhan--reddy--123-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/govardhan-reddy-mandireddy-770603334/"><img src="https://img.shields.io/badge/LinkedIn-Govardhan%20Reddy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:r.govardan393@gmail.com"><img src="https://img.shields.io/badge/Gmail-r.govardan393@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</div>
-
-<br/>
-
-<!-- ======================= FOOTER ======================= -->
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=620&lines=Learning+continuously.+Building+consistently.;Turning+ideas+into+impact." alt="Footer quote"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer" width="100%"/>
-
-</div>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Govardhan Reddy | Aspiring Data Analyst</title>
+<meta name="description" content="Govardhan Reddy, final-year B.Sc. Artificial Intelligence student building data analytics projects with Python, SQL and Power BI.">
+<meta property="og:title" content="Govardhan Reddy | Aspiring Data Analyst">
+<meta property="og:description" content="Data analytics projects with Python, SQL and Power BI.">
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Govardhan Reddy Mandireddy","sameAs":["https://github.com/Govardhan-reddy-123","https://www.linkedin.com/in/govardhan-reddy-mandireddy-770603334/"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffdf3;--ink:#1d1a05;--sun:#ffd21f;--line:#e8dc9a;--link:#705600;color-scheme:light}
+:root[data-theme=dark]{--bg:#17150a;--ink:#fbf6dc;--line:#4a431c;--link:#ffd21f;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17150a;--ink:#fbf6dc;--line:#4a431c;--link:#ffd21f;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 'Bricolage Grotesque',system-ui,sans-serif}
+.wrap{max-width:880px;margin:auto;padding:0 20px}
+a{color:var(--link)}
+a:focus-visible,select:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+header{background:var(--sun);color:#1d1a05;padding:20px 0 64px}
+header a{color:#1d1a05}
+nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:56px}
+nav select{margin-left:auto;font:inherit;background:#fffdf3;color:#1d1a05;border:2px solid #1d1a05;border-radius:6px;padding:4px 8px}
+h1{font-size:clamp(2.6rem,9vw,5.4rem);line-height:.98;font-weight:800;letter-spacing:-.02em}
+header p{max-width:34em;margin:20px 0 28px;font-size:1.15rem}
+.btn{display:inline-block;padding:10px 20px;border:2px solid #1d1a05;border-radius:6px;font-weight:700;text-decoration:none;margin:0 8px 8px 0}
+.btn.main{background:#1d1a05;color:#ffd21f}
+section{padding:48px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.8rem;margin-bottom:18px}
+h3{font-size:1.25rem}
+p{max-width:65ch}
+dl{display:grid;grid-template-columns:minmax(100px,180px) 1fr;gap:12px 20px}
+dt{font-weight:700}
+.project{border-left:6px solid var(--sun);padding-left:20px;margin-bottom:32px}
+footer{padding:32px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav aria-label="Main">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<select id="theme" aria-label="Colour theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+</nav>
+<h1>Govardhan Reddy</h1>
+<p>Aspiring data analyst and final-year B.Sc. Artificial Intelligence student. I turn data into answers to real business questions.</p>
+<a class="btn main" href="#projects">See my projects</a>
+<a class="btn" href="mailto:r.govardan393@gmail.com">Email me</a>
+</div></header>
+<main class="wrap">
+<section id="about">
+<h2>About me</h2>
+<p>I study at Krishna Veni Degree College (Autonomous), with a minor program in AI and Data Science through an IIT Indore course. My focus is data analytics, with a growing interest in AI and machine learning. I learn by building, combining coursework with regular SQL and Python practice. I’m open to entry-level data roles: Data Analyst, Business Analyst, AI/ML Engineer and Data Scientist.</p>
+</section>
+<section id="skills">
+<h2>Skills I’m learning and applying</h2>
+<dl>
+<dt>Programming</dt><dd>Python, SQL</dd>
+<dt>Analysis</dt><dd>Pandas, NumPy, Excel, Power BI</dd>
+<dt>Databases</dt><dd>MySQL, MS SQL Server, PostgreSQL</dd>
+<dt>Tools</dt><dd>Git, GitHub, Jupyter</dd>
+<dt>Exploring</dt><dd>Machine learning</dd>
+</dl>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<article class="project">
+<h3>Customer Shopping Behavior Analysis</h3>
+<p>End-to-end analysis of roughly 3,900 retail transactions to understand purchasing patterns, using Python and Pandas for analysis, MySQL for querying and Power BI for an interactive dashboard.</p>
+<a href="https://github.com/Govardhan-reddy-123/customer_behaviour_analysis_mgr">View the analysis repository</a>
+</article>
+<article class="project">
+<h3>SQL Daily Practice</h3>
+<p>A growing collection of SQL problems covering joins, aggregations, subqueries, window functions and CTEs.</p>
+<a href="https://github.com/Govardhan-reddy-123/SQL_DAILY-PRACTICE">View the SQL repository</a>
+</article>
+</section>
+</main>
+<footer class="wrap" id="contact">
+<h2>Let’s connect</h2>
+<p><a href="mailto:r.govardan393@gmail.com">r.govardan393@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/govardhan-reddy-mandireddy-770603334/">LinkedIn</a><br>
+<a href="https://github.com/Govardhan-reddy-123">GitHub</a></p>
+</footer>
+<script>
+const s=document.getElementById('theme'),r=document.documentElement;
+const apply=v=>{v==='system'?delete r.dataset.theme:r.dataset.theme=v;s.value=v};
+try{apply(localStorage.getItem('theme')||'system')}catch(e){}
+s.onchange=()=>{apply(s.value);try{localStorage.setItem('theme',s.value)}catch(e){}};
+</script>
+</body>
+</html>
